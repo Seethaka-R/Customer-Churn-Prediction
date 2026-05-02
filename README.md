@@ -194,6 +194,14 @@ streamlit run app/streamlit_app.py
 | `feature_importance.png` | Top 15 features by XGBoost gain |
 | `shap_summary.png` | SHAP beeswarm — direction and magnitude of each feature |
 
+
+![confusion matrix](outputs/confusion_matrix.png)
+![Roc_ccurve](outputs/roc_curve.png)
+![Feature importance](outputs/feature_importance.png)
+![](outputs/customerweb1.png)
+![](outputs/web2.png)
+
+
 ---
 
 ## 🔭 Future Improvements
@@ -208,8 +216,8 @@ streamlit run app/streamlit_app.py
 
 ## 👤 Author
 
-**[Your Name]**
-🔗 [LinkedIn](https://linkedin.com/in/yourprofile) · 📧 youremail@example.com · 🐙 [GitHub](https://github.com/yourusername)
+**Seethaka Rakshitha**
+🔗 [LinkedIn](https://linkedin.com/in/yourprofile) · 📧 seethakarakshitha901@example.com · 🐙 [GitHub](https://github.com/Seethaka-R)
 
 ---
 
